@@ -1,0 +1,2 @@
+Put the full path to your python.exe on the line below, then save as python_path.txt
+Example: C:\Users\Craig Hudson\AppData\Local\Programs\Python\Python312\python.exe
